@@ -1,0 +1,158 @@
+[
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-5_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/c3a6ac5a-af93-4ccc-afc2-6044b5f2f8bb",
+        "llm": "deepseek-r1:70b",
+        "num_questions": 3,
+        "num_prototypes": 500,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9656,
+            "context_recall": 0.8703,
+            "fbeta": 0.8878247934582796,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-6_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/8df2b9b5-f959-4d38-a4b5-2d0cf8babd6a",
+        "llm": "deepseek-r1:70b",
+        "num_questions": 10,
+        "num_prototypes": 50,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9324,
+            "context_recall": 0.8159,
+            "fbeta": 0.8368113078869212,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-3_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/a40f62f3-7c9a-4c25-aaea-322793482d2c",
+        "llm": "qwq",
+        "num_questions": 10,
+        "num_prototypes": 500,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9598,
+            "context_recall": 0.8068,
+            "fbeta": 0.833369177787344,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-7_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/f4ea2310-c35d-4b8e-9e6a-b2710da85dd5",
+        "llm": "deepseek-r1:70b",
+        "num_questions": 10,
+        "num_prototypes": 500,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.947,
+            "context_recall": 0.8079,
+            "fbeta": 0.8323519876411585,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-9_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/f3cd8889-ffa6-469c-91ba-c9394c7ec53e",
+        "llm": "phi4",
+        "num_questions": 3,
+        "num_prototypes": 500,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9627,
+            "context_recall": 0.7925,
+            "fbeta": 0.8215490599358216,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-10_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/eef8cd7c-9159-4508-b689-e8ae66a5d093",
+        "llm": "phi4",
+        "num_questions": 10,
+        "num_prototypes": 50,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9283,
+            "context_recall": 0.7958,
+            "fbeta": 0.8191851186515857,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-4_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/8afb8f5d-a369-40af-9128-634dd763a502",
+        "llm": "deepseek-r1:70b",
+        "num_questions": 3,
+        "num_prototypes": 50,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9388,
+            "context_recall": 0.7773,
+            "fbeta": 0.8049964037506895,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-0_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/3a13cf54-4610-47c3-abc4-700e9f516f12",
+        "llm": "qwq",
+        "num_questions": 3,
+        "num_prototypes": 50,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9365,
+            "context_recall": 0.7759,
+            "fbeta": 0.8034568986487979,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-1_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/2edf3db4-4beb-4c74-a140-de689d959a7a",
+        "llm": "qwq",
+        "num_questions": 3,
+        "num_prototypes": 500,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9476,
+            "context_recall": 0.7664,
+            "fbeta": 0.796875702247191,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-11_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/852a9c13-15eb-4012-a4b9-ab6870dea38a",
+        "llm": "phi4",
+        "num_questions": 10,
+        "num_prototypes": 500,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9382,
+            "context_recall": 0.767,
+            "fbeta": 0.796052258949511,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-2_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/2cfa6cb6-4c6b-4e57-9ea6-3a28e3713665",
+        "llm": "qwq",
+        "num_questions": 10,
+        "num_prototypes": 50,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9132,
+            "context_recall": 0.7616,
+            "fbeta": 0.7877549836897426,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250616-1935-quim\\results-8_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/c24488a0-58af-428f-86b1-142c4d665c0c",
+        "llm": "phi4",
+        "num_questions": 3,
+        "num_prototypes": 50,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9295,
+            "context_recall": 0.7554,
+            "fbeta": 0.7847993696070104,
+            "beta": 2
+        }
+    }
+]

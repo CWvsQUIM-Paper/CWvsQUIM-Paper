@@ -1,0 +1,43 @@
+2025-06-18 12:59:45,571 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-06-18 12:59:45,572 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-06-18 12:59:47,670 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-06-18 12:59:47,670 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy QuIM
+2025-06-18 12:59:47,670 - INFO - core.ressource_loader - Using new database ./../data_local/databases/question_to_question_inverted_index_matching.sqlite3
+2025-06-18 13:35:08,262 - INFO - core.retrievers.quim.helper - Processed 100/774 documents, 299 questions generated so far.
+2025-06-18 14:10:09,131 - INFO - core.retrievers.quim.helper - Processed 200/774 documents, 602 questions generated so far.
+2025-06-18 14:47:07,182 - INFO - core.retrievers.quim.helper - Processed 300/774 documents, 901 questions generated so far.
+2025-06-18 15:22:58,760 - INFO - core.retrievers.quim.helper - Processed 400/774 documents, 1203 questions generated so far.
+2025-06-18 15:56:21,857 - INFO - core.retrievers.quim.helper - Processed 500/774 documents, 1507 questions generated so far.
+2025-06-18 16:30:00,345 - INFO - core.retrievers.quim.helper - Processed 600/774 documents, 1808 questions generated so far.
+2025-06-18 17:03:02,393 - INFO - core.retrievers.quim.helper - Processed 700/774 documents, 2103 questions generated so far.
+2025-06-18 17:26:43,489 - INFO - core.ressource_loader - Creating new database...
+2025-06-18 17:26:43,505 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-18 17:26:44,584 - INFO - ragbot - Finished initializing rag-bot
+2025-06-18 17:26:44,624 - INFO - __main__ - STARTING 1. PARAMETER RUN
+2025-06-18 18:13:10,973 - INFO - __main__ - FINISHED AND SAVED 1. PARAMETER RUN
+
+2025-06-18 18:13:10,973 - INFO - __main__ - STARTING 2. PARAMETER RUN
+2025-06-18 19:01:07,260 - INFO - __main__ - FINISHED AND SAVED 2. PARAMETER RUN
+
+2025-06-18 19:01:07,261 - INFO - __main__ - STARTING 3. PARAMETER RUN
+2025-06-18 19:52:37,713 - INFO - __main__ - FINISHED AND SAVED 3. PARAMETER RUN
+
+2025-06-18 19:52:37,713 - INFO - __main__ - STARTING 4. PARAMETER RUN
+2025-06-18 20:56:10,302 - INFO - __main__ - FINISHED AND SAVED 4. PARAMETER RUN
+
+2025-06-18 20:56:10,302 - INFO - __main__ - STARTING 5. PARAMETER RUN
+2025-06-18 22:00:56,972 - INFO - __main__ - FINISHED AND SAVED 5. PARAMETER RUN
+
+2025-06-18 22:00:56,972 - INFO - __main__ - STARTING 6. PARAMETER RUN
+2025-06-18 23:08:48,735 - INFO - __main__ - FINISHED AND SAVED 6. PARAMETER RUN
+
+2025-06-18 23:08:48,735 - INFO - __main__ - STARTING 7. PARAMETER RUN
+2025-06-18 23:18:46,658 - INFO - __main__ - FINISHED AND SAVED 7. PARAMETER RUN
+
+2025-06-18 23:18:46,658 - INFO - __main__ - STARTING 8. PARAMETER RUN
+2025-06-18 23:28:47,151 - INFO - __main__ - FINISHED AND SAVED 8. PARAMETER RUN
+
+2025-06-18 23:28:47,151 - INFO - __main__ - STARTING 9. PARAMETER RUN
+2025-06-18 23:39:45,182 - INFO - __main__ - FINISHED AND SAVED 9. PARAMETER RUN
+
+2025-06-18 23:39:45,182 - INFO - __main__ - FINISHED ALL PARAMETER RUNS

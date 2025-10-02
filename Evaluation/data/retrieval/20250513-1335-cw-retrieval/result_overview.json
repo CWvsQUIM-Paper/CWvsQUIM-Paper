@@ -1,0 +1,80 @@
+[
+    {
+        "file_name": "./../data/retrieval/20250513-1600-cw\\results-3_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/4ee03d26-01fc-4da3-b72f-21bbc7248657",
+        "chunk_size": 128,
+        "context_window_size": 2,
+        "k": 4,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9695,
+            "context_recall": 0.9347,
+            "fbeta": 0.941458692625761,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250513-1600-cw\\results-1_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/317d11c8-fc2c-4c68-a291-63f23c0a70db",
+        "chunk_size": 256,
+        "context_window_size": 1,
+        "k": 3,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9545,
+            "context_recall": 0.9261,
+            "fbeta": 0.9316439893762779,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250513-1600-cw\\results-2_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/fc19f150-4169-4829-bb3d-55abb1e75b8a",
+        "chunk_size": 128,
+        "context_window_size": 3,
+        "k": 2,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9755,
+            "context_recall": 0.9108,
+            "fbeta": 0.9230441738696809,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250513-1600-cw\\results-0_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/dab5ca7c-792b-45e0-90fe-551d6239b71d",
+        "chunk_size": 256,
+        "context_window_size": 2,
+        "k": 2,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9615,
+            "context_recall": 0.9132,
+            "fbeta": 0.9224678517397882,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250513-1600-cw\\results-4_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/92cef84b-181a-4334-a484-e7a87c112721",
+        "chunk_size": 64,
+        "context_window_size": 4,
+        "k": 3,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.9814,
+            "context_recall": 0.8832,
+            "fbeta": 0.9012357344867743,
+            "beta": 2
+        }
+    },
+    {
+        "file_name": "./../data/retrieval/20250513-1600-cw\\results-5_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/3056fcbb-2843-4cec-a9c9-2a2f25adace7",
+        "chunk_size": 64,
+        "context_window_size": 3,
+        "k": 5,
+        "metrics": {
+            "llm_context_precision_with_reference": 0.962,
+            "context_recall": 0.8831,
+            "fbeta": 0.8978273551605335,
+            "beta": 2
+        }
+    }
+]

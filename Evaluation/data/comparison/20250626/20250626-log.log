@@ -1,0 +1,91 @@
+2025-06-26 09:43:12,007 - INFO - __main__ - STARTING 1. PARAMETER RUN
+2025-06-26 09:43:15,319 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-06-26 09:43:15,319 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-06-26 09:43:17,524 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-06-26 09:43:17,524 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy CONTEXT_WINDOW
+2025-06-26 09:43:17,918 - INFO - core.ressource_loader - Existing database found ./../data_local/databases/retriever_with_context_window-CW_1, overwriting
+2025-06-26 09:43:17,920 - INFO - core.ressource_loader - Creating new database...
+2025-06-26 09:43:17,934 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-26 09:46:40,447 - INFO - ragbot - Finished initializing rag-bot
+2025-06-26 10:03:51,422 - INFO - __main__ - FINISHED AND SAVED 1. PARAMETER RUN
+
+2025-06-26 10:03:51,423 - INFO - __main__ - STARTING 2. PARAMETER RUN
+2025-06-26 10:03:51,557 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-06-26 10:03:51,557 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-06-26 10:03:53,671 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-06-26 10:03:53,671 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy CONTEXT_WINDOW
+2025-06-26 10:03:53,873 - INFO - core.ressource_loader - Existing database found ./../data_local/databases/retriever_with_context_window-CW_2, overwriting
+2025-06-26 10:03:53,874 - INFO - core.ressource_loader - Creating new database...
+2025-06-26 10:03:53,875 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-26 10:07:18,663 - INFO - ragbot - Finished initializing rag-bot
+2025-06-26 10:24:29,466 - INFO - __main__ - FINISHED AND SAVED 2. PARAMETER RUN
+
+2025-06-26 10:24:29,466 - INFO - __main__ - STARTING 3. PARAMETER RUN
+2025-06-26 10:24:29,608 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-06-26 10:24:29,609 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-06-26 10:24:31,707 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-06-26 10:24:31,707 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy CONTEXT_WINDOW
+2025-06-26 10:24:31,948 - INFO - core.ressource_loader - Existing database found ./../data_local/databases/retriever_with_context_window-CW_3, overwriting
+2025-06-26 10:24:31,950 - INFO - core.ressource_loader - Creating new database...
+2025-06-26 10:24:31,951 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-26 10:27:53,156 - INFO - ragbot - Finished initializing rag-bot
+2025-06-26 10:45:03,226 - INFO - __main__ - FINISHED AND SAVED 3. PARAMETER RUN
+
+2025-06-26 10:45:03,226 - INFO - __main__ - STARTING 4. PARAMETER RUN
+2025-06-26 10:45:03,378 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-06-26 10:45:03,378 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-06-26 10:45:05,647 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-06-26 10:45:05,648 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy QuIM
+2025-06-26 10:45:05,648 - INFO - core.ressource_loader - Existing database found ./../data_local/databases/question_to_question_inverted_index_matching-QUIM_1.sqlite3, removing and using new database
+2025-06-26 11:19:28,180 - INFO - core.retrievers.quim.helper - Processed 100/774 documents, 301 questions generated so far.
+2025-06-26 11:55:02,221 - INFO - core.retrievers.quim.helper - Processed 200/774 documents, 603 questions generated so far.
+2025-06-26 12:29:16,075 - INFO - core.retrievers.quim.helper - Processed 300/774 documents, 912 questions generated so far.
+2025-06-26 13:03:57,848 - INFO - core.retrievers.quim.helper - Processed 400/774 documents, 1210 questions generated so far.
+2025-06-26 13:36:46,635 - INFO - core.retrievers.quim.helper - Processed 500/774 documents, 1512 questions generated so far.
+2025-06-26 14:10:44,389 - INFO - core.retrievers.quim.helper - Processed 600/774 documents, 1811 questions generated so far.
+2025-06-26 14:42:35,418 - INFO - core.retrievers.quim.helper - Processed 700/774 documents, 2110 questions generated so far.
+2025-06-26 15:06:56,880 - INFO - core.ressource_loader - Existing database found ./../data_local/databases/question_to_question_inverted_index_matching-QUIM_1, overwriting
+2025-06-26 15:06:56,882 - INFO - core.ressource_loader - Creating new database...
+2025-06-26 15:06:56,883 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-26 15:06:57,747 - INFO - ragbot - Finished initializing rag-bot
+2025-06-26 15:22:54,589 - INFO - __main__ - FINISHED AND SAVED 4. PARAMETER RUN
+
+2025-06-26 15:22:54,589 - INFO - __main__ - STARTING 5. PARAMETER RUN
+2025-06-26 15:22:54,722 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-06-26 15:22:54,722 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-06-26 15:22:57,528 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-06-26 15:22:57,529 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy QuIM
+2025-06-26 15:22:57,529 - INFO - core.ressource_loader - Existing database found ./../data_local/databases/question_to_question_inverted_index_matching-QUIM_2.sqlite3, removing and using new database
+2025-06-26 15:57:59,610 - INFO - core.retrievers.quim.helper - Processed 100/774 documents, 298 questions generated so far.
+2025-06-26 16:34:17,159 - INFO - core.retrievers.quim.helper - Processed 200/774 documents, 601 questions generated so far.
+2025-06-26 17:10:21,973 - INFO - core.retrievers.quim.helper - Processed 300/774 documents, 901 questions generated so far.
+2025-06-26 17:45:42,265 - INFO - core.retrievers.quim.helper - Processed 400/774 documents, 1203 questions generated so far.
+2025-06-26 18:18:53,000 - INFO - core.retrievers.quim.helper - Processed 500/774 documents, 1502 questions generated so far.
+2025-06-26 18:53:24,688 - INFO - core.retrievers.quim.helper - Processed 600/774 documents, 1803 questions generated so far.
+2025-06-26 19:24:48,020 - INFO - core.retrievers.quim.helper - Processed 700/774 documents, 2101 questions generated so far.
+2025-06-26 19:51:11,828 - INFO - core.ressource_loader - Existing database found ./../data_local/databases/question_to_question_inverted_index_matching-QUIM_2, overwriting
+2025-06-26 19:51:11,830 - INFO - core.ressource_loader - Creating new database...
+2025-06-26 19:51:11,831 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-26 19:51:12,779 - INFO - ragbot - Finished initializing rag-bot
+2025-06-26 20:06:29,092 - INFO - __main__ - FINISHED AND SAVED 5. PARAMETER RUN
+
+2025-06-26 20:06:29,092 - INFO - __main__ - STARTING 6. PARAMETER RUN
+2025-06-26 20:06:29,226 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-06-26 20:06:29,226 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-06-26 20:06:31,275 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-06-26 20:06:31,276 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy QuIM
+2025-06-26 20:06:31,276 - INFO - core.ressource_loader - Existing database found ./../data_local/databases/question_to_question_inverted_index_matching-QUIM_3.sqlite3, removing and using new database
+2025-06-26 20:40:26,362 - INFO - core.retrievers.quim.helper - Processed 100/774 documents, 299 questions generated so far.
+2025-06-26 21:15:08,347 - INFO - core.retrievers.quim.helper - Processed 200/774 documents, 598 questions generated so far.
+2025-06-26 21:50:31,544 - INFO - core.retrievers.quim.helper - Processed 300/774 documents, 899 questions generated so far.
+2025-06-26 22:26:37,883 - INFO - core.retrievers.quim.helper - Processed 400/774 documents, 1199 questions generated so far.
+2025-06-26 22:59:57,544 - INFO - core.retrievers.quim.helper - Processed 500/774 documents, 1497 questions generated so far.
+2025-06-26 23:32:11,669 - INFO - core.retrievers.quim.helper - Processed 600/774 documents, 1798 questions generated so far.
+2025-06-27 00:04:19,334 - INFO - core.retrievers.quim.helper - Processed 700/774 documents, 2098 questions generated so far.
+2025-06-27 00:28:10,771 - INFO - core.ressource_loader - Existing database found ./../data_local/databases/question_to_question_inverted_index_matching-QUIM_3, overwriting
+2025-06-27 00:28:10,772 - INFO - core.ressource_loader - Creating new database...
+2025-06-27 00:28:10,774 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-27 00:28:11,680 - INFO - ragbot - Finished initializing rag-bot
+2025-06-27 00:43:22,079 - INFO - __main__ - FINISHED AND SAVED 6. PARAMETER RUN
+
+2025-06-27 00:43:22,079 - INFO - __main__ - FINISHED ALL PARAMETER RUNS

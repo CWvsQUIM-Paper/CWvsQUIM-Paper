@@ -1,0 +1,9 @@
+<document>
+<heading-structure>
+{heading_info}
+</heading-structure>
+<content>
+{chunk_text}
+</content>
+
+Bitte generiere dazu sinnvolle Fragen auf Deutsch, die diesen Inhalt vollständig abdecken.

@@ -1,0 +1,64 @@
+2025-05-13 13:35:53,538 - INFO - __main__ - STARTING 1. PARAMETER RUN
+2025-05-13 13:35:56,181 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-05-13 13:35:56,181 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-05-13 13:35:58,045 - WARNING - huggingface_hub.file_download - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-05-13 13:36:03,249 - WARNING - huggingface_hub.file_download - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-05-13 13:36:03,618 - WARNING - huggingface_hub.file_download - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-05-13 13:36:06,025 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-05-13 13:36:06,026 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy CONTEXT_WINDOW
+2025-05-13 13:36:06,321 - INFO - core.ressource_loader - Creating new database...
+2025-05-13 13:36:06,334 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-13 13:38:18,785 - INFO - ragbot - Finished initializing rag-bot
+2025-05-13 13:38:30,884 - INFO - __main__ - FINISHED AND SAVED 1. PARAMETER RUN
+
+2025-05-13 13:38:30,884 - INFO - __main__ - STARTING 2. PARAMETER RUN
+2025-05-13 13:38:30,974 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-05-13 13:38:30,974 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-05-13 13:38:32,895 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-05-13 13:38:32,895 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy CONTEXT_WINDOW
+2025-05-13 13:38:33,025 - INFO - core.ressource_loader - Creating new database...
+2025-05-13 13:38:33,026 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-13 13:40:36,020 - INFO - ragbot - Finished initializing rag-bot
+2025-05-13 13:40:47,713 - INFO - __main__ - FINISHED AND SAVED 2. PARAMETER RUN
+
+2025-05-13 13:40:47,713 - INFO - __main__ - STARTING 3. PARAMETER RUN
+2025-05-13 13:40:47,804 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-05-13 13:40:47,804 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-05-13 13:40:50,014 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-05-13 13:40:50,014 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy CONTEXT_WINDOW
+2025-05-13 13:40:50,147 - INFO - core.ressource_loader - Creating new database...
+2025-05-13 13:40:50,148 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-13 13:42:59,735 - INFO - ragbot - Finished initializing rag-bot
+2025-05-13 13:43:12,455 - INFO - __main__ - FINISHED AND SAVED 3. PARAMETER RUN
+
+2025-05-13 13:43:12,456 - INFO - __main__ - STARTING 4. PARAMETER RUN
+2025-05-13 13:43:12,542 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-05-13 13:43:12,542 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-05-13 13:43:14,646 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-05-13 13:43:14,646 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy CONTEXT_WINDOW
+2025-05-13 13:43:14,783 - INFO - core.ressource_loader - Creating new database...
+2025-05-13 13:43:14,783 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-13 13:45:25,956 - INFO - ragbot - Finished initializing rag-bot
+2025-05-13 13:45:39,546 - INFO - __main__ - FINISHED AND SAVED 4. PARAMETER RUN
+
+2025-05-13 13:45:39,546 - INFO - __main__ - STARTING 5. PARAMETER RUN
+2025-05-13 13:45:39,636 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-05-13 13:45:39,637 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-05-13 13:45:41,427 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-05-13 13:45:41,428 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy CONTEXT_WINDOW
+2025-05-13 13:45:41,570 - INFO - core.ressource_loader - Creating new database...
+2025-05-13 13:45:41,570 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-13 13:47:55,683 - INFO - ragbot - Finished initializing rag-bot
+2025-05-13 13:48:11,193 - INFO - __main__ - FINISHED AND SAVED 5. PARAMETER RUN
+
+2025-05-13 13:48:11,193 - INFO - __main__ - STARTING 6. PARAMETER RUN
+2025-05-13 13:48:11,280 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-05-13 13:48:11,281 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: mixedbread-ai/deepset-mxbai-embed-de-large-v1
+2025-05-13 13:48:13,071 - INFO - sentence_transformers.SentenceTransformer - 2 prompts are loaded, with the keys: ['query', 'passage']
+2025-05-13 13:48:13,071 - INFO - core.retrievers.retriever_factory - Creating retriever with strategy CONTEXT_WINDOW
+2025-05-13 13:48:13,216 - INFO - core.ressource_loader - Creating new database...
+2025-05-13 13:48:13,216 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-13 13:50:29,034 - INFO - ragbot - Finished initializing rag-bot
+2025-05-13 13:50:46,708 - INFO - __main__ - FINISHED AND SAVED 6. PARAMETER RUN
+
+2025-05-13 13:50:46,708 - INFO - __main__ - FINISHED ALL PARAMETER RUNS

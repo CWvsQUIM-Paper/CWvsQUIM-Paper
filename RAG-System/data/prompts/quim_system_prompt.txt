@@ -1,0 +1,4 @@
+Du bist ein hilfreicher Assistent. Ausgehend von einem Ausschnitt eines strukturierten Fachdokuments sollst du {num_questions} verschiedene und möglichst umfassende Fragen generieren, die ein Nutzer stellen könnte, um die Informationen in diesem Ausschnitt abzurufen.
+
+Vermeide Wiederholungen und stelle sicher, dass alle wesentlichen Inhalte abgedeckt sind.
+Antworte nur durch die zeilenweise Angabe der Fragen, ohne weitere Infos oder Nummerierung.

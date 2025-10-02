@@ -1,0 +1,10 @@
+<kontext>
+{context}
+</kontext>
+
+<frage>
+{question}
+</frage>
+
+Beantworte die Frage nur basierend auf dem Kontext.
+Falls die Antwort nicht im Kontext vorhanden ist, sage nichts Falsches und verweise auf das Kontaktformular.

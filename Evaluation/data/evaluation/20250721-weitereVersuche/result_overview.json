@@ -1,0 +1,29 @@
+[
+    {
+        "file_name": "./../data/evaluation/20250721-weitereVersuche\\QUIM_2-results_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/baf0b618-60cf-4c83-8e3d-cbcfeb73a308",
+        "llm": "phi4",
+        "temperature": 0.0,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.6065
+        }
+    },
+    {
+        "file_name": "./../data/evaluation/20250721-weitereVersuche\\QUIM_1-results_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/10e18eed-3ee4-4d3f-88bf-9ae0d23f926a",
+        "llm": "phi4",
+        "temperature": 0.0,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.5955
+        }
+    },
+    {
+        "file_name": "./../data/evaluation/20250721-weitereVersuche\\QUIM_3-results_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/e4419b95-41da-4ee0-85a6-add1d56988c7",
+        "llm": "phi4",
+        "temperature": 0.0,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.5945
+        }
+    }
+]

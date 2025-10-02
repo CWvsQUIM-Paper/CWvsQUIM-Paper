@@ -1,0 +1,15 @@
+<kontext>
+{context}
+</kontext>
+
+<anfrage>
+<nutzergruppe>
+{user_group}
+</nutzergruppe>
+<frage>
+{question}
+</frage>
+</anfrage>
+
+Beantworte die Frage nur basierend auf dem Kontext.
+Falls die Antwort nicht im Kontext vorhanden ist, sage nichts Falsches und verweise auf das Kontaktformular.

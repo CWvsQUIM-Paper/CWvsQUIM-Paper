@@ -1,0 +1,83 @@
+[
+    {
+        "file_name": "./../data/generation/20250514-cw/results-1_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/95c86deb-ffc7-470f-b927-7f24ba619097",
+        "llm": "qwq",
+        "temperature": 0.6,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.4113
+        }
+    },
+    {
+        "file_name": "./../data/generation/20250514-cw/results-6_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/07cecdbe-8fae-49b3-a9a7-a97c1042de57",
+        "llm": "phi4",
+        "temperature": 0.0,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.4099
+        }
+    },
+    {
+        "file_name": "./../data/generation/20250514-cw/results-0_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/d92775cb-a12c-43dc-b612-b80aa8754cd6",
+        "llm": "qwq",
+        "temperature": 0.0,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.4087
+        }
+    },
+    {
+        "file_name": "./../data/generation/20250514-cw/results-2_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/d3d78148-9950-4106-bb11-dffa500a7911",
+        "llm": "qwq",
+        "temperature": 1.2,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.4078
+        }
+    },
+    {
+        "file_name": "./../data/generation/20250514-cw/results-7_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/a0084baa-8c6a-4452-b3d8-8582b9cbca04",
+        "llm": "phi4",
+        "temperature": 0.6,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.4063
+        }
+    },
+    {
+        "file_name": "./../data/generation/20250514-cw/results-8_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/4f8a4b98-06c0-4664-aa02-91ff3bead315",
+        "llm": "phi4",
+        "temperature": 1.2,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.3745
+        }
+    },
+    {
+        "file_name": "./../data/generation/20250514-cw/results-4_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/a58e3f81-7a33-4d88-b0f6-06a486490067",
+        "llm": "deepseek-r1:70b",
+        "temperature": 0.6,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.3692
+        }
+    },
+    {
+        "file_name": "./../data/generation/20250514-cw/results-3_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/354a6ad1-aa96-4375-b04c-93c25fb5d518",
+        "llm": "deepseek-r1:70b",
+        "temperature": 0.0,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.3634
+        }
+    },
+    {
+        "file_name": "./../data/generation/20250514-cw/results-5_eval.json",
+        "ragas_app_url": "https://app.ragas.io/dashboard/alignment/evaluation/a21c2af9-4259-421d-b915-baaec8adb703",
+        "llm": "deepseek-r1:70b",
+        "temperature": 1.2,
+        "metrics": {
+            "factual_correctness(mode=f1)": 0.3522
+        }
+    }
+]

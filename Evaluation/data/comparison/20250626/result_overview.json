@@ -1,0 +1,74 @@
+[
+    {
+        "dir": "./../data/comparison/20250626/quim_korrigiert",
+        "mean_factual_correctness(mode=f1)": 0.5578333333333333,
+        "total_eval_costs": {
+            "input_tokens": 2229542,
+            "output_tokens": 717594,
+            "total_costs_dollar": 2.0399672000000004
+        },
+        "worst_run": [
+            0.5559,
+            "./../data/comparison/20250626/quim_korrigiert/QUIM_3-results_eval.json",
+            "https://app.ragas.io/dashboard/alignment/evaluation/312b407a-0c67-49d5-8c3c-088531390935"
+        ],
+        "best_run": [
+            0.56,
+            "./../data/comparison/20250626/quim_korrigiert/QUIM_1-results_eval.json",
+            "https://app.ragas.io/dashboard/alignment/evaluation/b893f06d-0cc3-4cfe-8f9f-e62048f1969f"
+        ],
+        "all_runs": [
+            [
+                0.56,
+                "./../data/comparison/20250626/quim_korrigiert/QUIM_1-results_eval.json",
+                "https://app.ragas.io/dashboard/alignment/evaluation/b893f06d-0cc3-4cfe-8f9f-e62048f1969f"
+            ],
+            [
+                0.5576,
+                "./../data/comparison/20250626/quim_korrigiert/QUIM_2-results_eval.json",
+                "https://app.ragas.io/dashboard/alignment/evaluation/86c832d3-b085-4e34-8027-7faf2fbe2aa2"
+            ],
+            [
+                0.5559,
+                "./../data/comparison/20250626/quim_korrigiert/QUIM_3-results_eval.json",
+                "https://app.ragas.io/dashboard/alignment/evaluation/312b407a-0c67-49d5-8c3c-088531390935"
+            ]
+        ]
+    },
+    {
+        "dir": "./../data/comparison/20250626/cw_korrigiert",
+        "mean_factual_correctness(mode=f1)": 0.5432666666666667,
+        "total_eval_costs": {
+            "input_tokens": 1883714,
+            "output_tokens": 773414,
+            "total_costs_dollar": 1.990948
+        },
+        "worst_run": [
+            0.5377,
+            "./../data/comparison/20250626/cw_korrigiert/CW_1-results_eval.json",
+            "https://app.ragas.io/dashboard/alignment/evaluation/bdd4e8d8-4492-48ba-8223-d6a7a4630618"
+        ],
+        "best_run": [
+            0.5509,
+            "./../data/comparison/20250626/cw_korrigiert/CW_2-results_eval.json",
+            "https://app.ragas.io/dashboard/alignment/evaluation/894f1abd-9965-4cb7-a0e9-135052a1bd0e"
+        ],
+        "all_runs": [
+            [
+                0.5377,
+                "./../data/comparison/20250626/cw_korrigiert/CW_1-results_eval.json",
+                "https://app.ragas.io/dashboard/alignment/evaluation/bdd4e8d8-4492-48ba-8223-d6a7a4630618"
+            ],
+            [
+                0.5509,
+                "./../data/comparison/20250626/cw_korrigiert/CW_2-results_eval.json",
+                "https://app.ragas.io/dashboard/alignment/evaluation/894f1abd-9965-4cb7-a0e9-135052a1bd0e"
+            ],
+            [
+                0.5412,
+                "./../data/comparison/20250626/cw_korrigiert/CW_3-results_eval.json",
+                "https://app.ragas.io/dashboard/alignment/evaluation/3c908fe3-5e67-4448-a1c2-b368a49a52e1"
+            ]
+        ]
+    }
+]
